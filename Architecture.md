@@ -1,28 +1,25 @@
-Test
+Architecture
 
+[![](https://mermaid.ink/img/pako:eNqVktFqgzAUhl8l5Lq-gIxBW2XtaKtot13UXZzqqQ3TRGJckeC7L1GHKwhluZAQv_P_5-SPpqnIkLr0UohbegWpyNEjhCTcfMgqCj5iPzqtpLjVKD-fHIdsVFmQEHIkjvO8Oe53A7oMw9OyqgqWgmKCW_Q1Dg4kwroSvO7pZbgd4Lo55xKqK4kryXhO_hQmfEDuMA8UnMGI7KBFOQF27YPDS6D3gufCW3XTP-TZrFaElaiZErKdU4v8MNAT0tmJfa6Yau0AvddjixjlN0tnuzW3-b5d-3pEen1PlMC41bfuj-XXgispigLlnIONRPe5JHwie6O3GtcwRDH2cV9q8tE2o38V9l2OG7qgJUozTWZelLbHCVVXLDGhrtlmIL8SmvDOcE2VgUI_s9dM3QsUNS4oNErELU-pq2SDv5DHwAxejlT3A9U50ow)](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNqVktFqgzAUhl8l5Lq-gIxBW2XtaKtot13UXZzqqQ3TRGJckeC7L1GHKwhluZAQv_P_5-SPpqnIkLr0UohbegWpyNEjhCTcfMgqCj5iPzqtpLjVKD-fHIdsVFmQEHIkjvO8Oe53A7oMw9OyqgqWgmKCW_Q1Dg4kwroSvO7pZbgd4Lo55xKqK4kryXhO_hQmfEDuMA8UnMGI7KBFOQF27YPDS6D3gufCW3XTP-TZrFaElaiZErKdU4v8MNAT0tmJfa6Yau0AvddjixjlN0tnuzW3-b5d-3pEen1PlMC41bfuj-XXgispigLlnIONRPe5JHwie6O3GtcwRDH2cV9q8tE2o38V9l2OG7qgJUozTWZelLbHCVVXLDGhrtlmIL8SmvDOcE2VgUI_s9dM3QsUNS4oNErELU-pq2SDv5DHwAxejlT3A9U50ow)
 
+## Controller Layer
 
-```mermaid
-flowchart TD   
-    BROWSER[Browser]<-- Html Page -->HTML
-    APP[Application]<--Response -->API
-    subgraph Spring Application
+### HTML Controller
 
-        subgraph Database Layer
-            MONGO{MongoDB}
-        end
+#### HTML Page
 
-        subgraph Repository Layer
-            REPO{Repository}<-- Entity -->MONGO
-        end
+### API Controller
 
-        subgraph Service Layer
-            SERVICE{Service}<-- Domain -->REPO
-        end
+#### JSON Response
 
-        subgraph Controller Layer
-            HTML{HTML\nController}<-- UseCase -->SERVICE
-            API{API\nController}<-- UseCase -->SERVICE
-        end
-    end
-```
+### UseCase
+
+## Service Layer
+
+### Domain
+
+## Repository Layer
+
+### Entity
+
+## Database Layer
