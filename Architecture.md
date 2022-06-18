@@ -1,5 +1,3 @@
-Architecture
-
 ![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/695667/174452302-5f60a639-5b4a-4d0a-9d2a-253e983088b5.svg)
 
 ## Controller Layer
