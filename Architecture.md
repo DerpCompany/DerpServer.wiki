@@ -1,6 +1,6 @@
 Architecture
 
-![Untitled Diagram](https://user-images.githubusercontent.com/695667/174451741-418d6674-fa47-4d08-a0b3-f07aa9e9397b.jpg)
+![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/695667/174452302-5f60a639-5b4a-4d0a-9d2a-253e983088b5.svg)
 
 ## Controller Layer
 
@@ -10,7 +10,7 @@ A controller will defer any business logic to the service layer.
 
 ### HTML Controller
 
-A HTML controller will interface with a Service use it's result to populate a HTML template. The return value will be the name of the template to display.
+A HTML controller will interface with a Service and use it's result to populate a HTML template. The return value will be the name of the template to display.
 
 #### HTML Page
 
@@ -18,22 +18,26 @@ An HTML will be delivered using a Mustache template and a payload to populate th
 
 ### API Controller
 
-The API Controller will interface with a service to perform operations or retrieve data. The controller will send and receive Response objects that are automatically serialized from and to JSON. In this layer, we will need to map between the Response object and the 
-
-#### JSON Response
-
-The UseCase objects are serializable into JSON via Jackson.
-
-### UseCase
-
-
+The API Controller will interface with a service to perform operations or retrieve data. The controller will send and receive Response objects that are automatically serialized from and to JSON. In this layer, we will need to map between the Domain object and the Response object.
 
 ## Service Layer
 
-### Domain
+This layer will contain most of the business logic. This lawyer will operate only with Domain models. 
 
 ## Repository Layer
 
-### Entity
+The Repository layer responsibility is to store and retrieve objects from a database. Repositories are intended to be very light classes who only access the database and interfaces Domain models and Entity models.
 
-## Database Layer
+# Data models
+
+## JSON Response
+
+The Response objects are serializable into JSON via Jackson. This object is created from a Domain class and it is returned from the API Controller.
+
+## Domain
+
+Domain models will contain the information to perform the required business logic internal to the application. 
+
+## Entity
+
+Entity models are classes optimized for being stored in the database.
